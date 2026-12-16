@@ -19,7 +19,7 @@
 | 아이오스 사업 규모 | 1인 개발 서비스로 고객사 운영 | 고객사 10곳, 월 매출 약 1억 원, 등록 상품 약 30만 개 |
 | 아이오스 주문 자동화 | 주문 수집부터 도매사 발주, 송장 등록까지 무인 처리 | 하루 평균 150건, 수작업 기준 하루 7시간 이상(약 1명분) 절감 |
 | 아이오스 연동 구조 | 도매사 56곳을 11개 플랫폼 계열 공통 모듈로 정리 | 신규 도매사 연동 3일에서 반나절로 단축 |
-| AI 활용 개발 | Claude Code와 규칙 저장소, PR 검수, 자동 배포로 개발 방식 개편 | 2026.10 ~ 12 약 2개월 반 동안 PR 약 600건 머지 |
+| AI 활용 개발 | Claude Code와 규칙 저장소, PR 검수, 자동 배포로 개발 방식 개편 | 2026.10 ~ 12 약 2개월 반 동안 PR 약 590건 머지 |
 | 금창 RPA | 협력사 포털 데이터 자동 수집 후 ERP 등록 | 연간 약 1,000시간(약 0.5명분) 절감, 수집 주기 주 2회에서 매시간 |
 | 금창 사내 웹포탈 | 근태관리, 공정순회일지 웹앱 | 전 사원 약 500명 사용 |
 | 금창 대시보드 | 라인별 불량률, 발전량, 온습도 모니터링 | 3개 팀 약 20명이 회의 때마다 사용 |
@@ -35,7 +35,7 @@
 | Crawling / RPA | Selenium, Puppeteer |
 | Frontend | React, MUI |
 | Infra / 배포 | AWS (Lightsail, SSM), GitHub Actions, Linux, Nginx, PM2 |
-| AI 활용 | Claude Code (주력), Codex, Cursor, Gemini, LLM API 연동 |
+| AI 활용 | Claude Code (주력), Codex, Cursor, Gemini, Claude API 연동 |
 | 협업 | Git, GitHub PR, Jira, Notion, Slack |
 
 ## 경력
